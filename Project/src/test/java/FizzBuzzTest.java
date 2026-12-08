@@ -30,4 +30,12 @@ class FizzBuzzTest {
         assertEquals("FizzBuzz", App.convert(30));
         assertEquals("FizzBuzz", App.convert(90));
     }
+    @Test
+    void testSpecialNumbers() {
+        assertEquals("FizzBuzz", App.convert(0));
+        assertEquals("Fizz", App.convert(-3));
+        assertEquals("Buzz", App.convert(-5));
+        assertEquals("FizzBuzz", App.convert(-15));
+        assertEquals("-1", App.convert(-1));
+    }
 }
