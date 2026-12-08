@@ -8,7 +8,7 @@
 | 1 | Kanokporn Booncrong | 673380024-0 | `Kanokporn_0240` |
 | 2 | Chidchanok Chanapa | 673380033-9 | `Chidchanok_0339` |
 | 3 | Yathicha Chansrisuriyawong | 673380034-7 | `Yathicha_0347` |
-| 4 | Poranan Budsadeewong | 673380276-3 | `Poranun_2763` |
+| 4 | Poranun Budsadeewong | 673380276-3 | `Poranun_2763` |
 
 ## 2. Team Collaboration Workflow
 
